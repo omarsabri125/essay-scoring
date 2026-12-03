@@ -1,0 +1,95 @@
+{
+  "source": {
+    "citation": "Crossley, S. A., Tian, Y., Baffour, P., Franklin, A., Kim, Y., Morris, W., Benner, B., Picou, A., & Boser, U. (2023). The English Language Learner Insight, Proficiency and Skills Evaluation (ELLIPSE) Corpus. International Journal of Learner Corpus Research, 9(2), 248-269. https://doi.org/10.1075/ijlcr.22026.cro",
+    "location": "Preprint, Figure 1 (p. 11): English Proficiency Scoring Rubric for English Language Learners (analytic columns only)",
+    "preprint_url": "https://zenodo.org/records/11217937/files/ellipse_pre_print.pdf",
+    "license": "CC BY 4.0",
+    "transcription_note": "Descriptors transcribed from the figure; only line breaks and hyphenation were cleaned up."
+  },
+  "scale": {
+    "min": 1.0,
+    "max": 5.0,
+    "step": 0.5,
+    "note": "The rubric describes integer levels 1-5. Each essay was scored by two raters and the released score is their average, which is why half points occur."
+  },
+  "criteria": {
+    "cohesion": {
+      "name": "Cohesion",
+      "levels": {
+        "5": "Text organization consistently well controlled using a variety of effective linguistic features such as reference and transitional words and phrases to connect ideas across sentences and paragraphs; appropriate overlap of ideas.",
+        "4": "Organization generally well controlled; a range of cohesive devices used appropriately such as reference and transitional words and phrases to connect ideas; generally appropriate overlap of ideas.",
+        "3": "Organization generally controlled; cohesive devices used but limited in type; some repetitive, mechanical, or faulty use of cohesion use within and/or between sentences and paragraphs.",
+        "2": "Organization only partially developed with a lack of logical sequencing of ideas; some basic cohesive devices used but with inaccuracy or repetition.",
+        "1": "No clear control of organization; cohesive devices not present or unsuccessfully used; presentation of ideas unclear."
+      }
+    },
+    "syntax": {
+      "name": "Syntax",
+      "levels": {
+        "5": "Flexible and effective use of a full range of syntactic structures including simple, compound, and complex sentences; there may be rare minor and negligible errors in sentence formation.",
+        "4": "Appropriate use of a variety of syntactic structures, such as simple, compound, and complex sentences; occasional errors or inappropriateness in sentence formation.",
+        "3": "Simple, compound, and complex syntactic structures present although the range may be limited; some apparent errors in sentence formation, especially in more complex sentences.",
+        "2": "Some sentence variation used; many sentence structure problems.",
+        "1": "Pervasive and basic errors in sentence structure and word order that cause confusion; basic sentences errors common."
+      }
+    },
+    "vocabulary": {
+      "name": "Vocabulary",
+      "levels": {
+        "5": "Wide range of vocabulary flexibly and effectively used to convey precise meanings; skillful use of topic-related terms and less common words; rare negligible inaccuracies in word use.",
+        "4": "Sufficient range of vocabulary to allow flexibility and precision; appropriate use of topic-related terms and less common lexical items.",
+        "3": "Minimally adequate range of vocabulary for the topic; no precise use of subtle word meanings; topic related terms only used occasionally; attempts to use less common vocabulary but with some inaccuracy.",
+        "2": "Narrow range of vocabulary to convey basic and elementary meaning; topic related terms used inappropriately; errors in word formation and word choice that may distort meanings.",
+        "1": "Limited vocabulary often inappropriately used; limited control of word choice and word forms; little attempt to use topic-related terms."
+      }
+    },
+    "phraseology": {
+      "name": "Phraseology",
+      "levels": {
+        "5": "Flexible and effective use of a variety of phrases, such as idioms, collocations, and lexical bundles, to convey precise and subtle meanings; rare minor inaccuracies that are negligible.",
+        "4": "Appropriate use of a variety of phrases, such as idioms, collocations, and lexical bundles; occasional inaccuracies and colloquialisms.",
+        "3": "Evident use of phrases such as idioms, collocations, and lexical bundles but without much variety; some noticeable repetitions and misuses.",
+        "2": "Narrow range of phrases, such as collocations and lexical bundles, used to convey basic and elementary meaning; many repetitions and/or misuses of phrases.",
+        "1": "Memorized chunks of language, or simple phrasal patterns predominate; many repetitions and misuses of phrases."
+      }
+    },
+    "grammar": {
+      "name": "Grammar",
+      "levels": {
+        "5": "Command of grammar and usage with few or no errors.",
+        "4": "Minimal errors in grammar and usage.",
+        "3": "Some errors in grammar and usage.",
+        "2": "Many errors in grammar and usage.",
+        "1": "Errors in grammar and usage throughout."
+      }
+    },
+    "conventions": {
+      "name": "Conventions",
+      "levels": {
+        "5": "Consistent use of appropriate conventions to convey meaning; spelling, capitalization, and punctuation errors nonexistent or negligible.",
+        "4": "Generally consistent use of appropriate conventions to convey meaning; spelling, capitalization, and punctuation errors few and not distracting.",
+        "3": "Developing use of conventions to convey meaning; errors in spelling, capitalization, and punctuation that are sometimes distracting.",
+        "2": "Variable use of conventions; spelling, capitalization, and punctuation errors frequent and distracting.",
+        "1": "Minimal use of conventions; spelling, capitalization, and punctuation errors throughout."
+      }
+    }
+  },
+  "human_agreement_ceiling": {
+    "statistic": "Cohen's kappa (the paper does not say whether it is weighted)",
+    "location": "Preprint, Table 1 (p. 12)",
+    "sample": "Initial corpus of 8,890 essays, pre-adjudication ratings, before 2,408 unreliable essays were removed",
+    "values": {
+      "cohesion": 0.562,
+      "syntax": 0.559,
+      "vocabulary": 0.518,
+      "phraseology": 0.561,
+      "grammar": 0.593,
+      "conventions": 0.580
+    },
+    "caveats": [
+      "Not necessarily quadratic weighted, so not directly comparable with QWK.",
+      "Computed before adjudication and before unreliable essays were removed; agreement on the released data is likely higher.",
+      "Measures one rater against another, while the model is compared with the average of two raters."
+    ]
+  }
+}
