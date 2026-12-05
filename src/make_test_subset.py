@@ -1,12 +1,3 @@
-"""Pick the fixed random subset of the test split that the LLM conditions are run on.
-
-The full test split (783 essays x 3 conditions x 3 runs) would take about
-24 hours on the local GPU, so we use 200 essays (about 6 hours).
-This file is committed before the experiment is run.
-
-Run: python -m src.make_test_subset
-"""
-
 import random
 from pathlib import Path
 

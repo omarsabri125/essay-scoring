@@ -1,0 +1,4 @@
+,mean_confidence,confidence_when_exact,confidence_when_off_by_1+,share_off_by_1+,corr_confidence_abs_error
+full,0.898,0.893,0.909,0.264,0.119
+names,0.9,0.889,0.912,0.404,0.177
+shuffled,0.899,0.893,0.913,0.347,0.167

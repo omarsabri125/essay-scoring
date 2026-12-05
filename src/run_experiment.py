@@ -1,11 +1,3 @@
-"""Run the experiment: 200 test essays x 3 conditions x 3 runs.
-
-Every model answer is appended to results/predictions.csv straight away.
-If the run stops, start it again: essays that are already done are skipped.
-
-Run: python -m src.run_experiment
-"""
-
 import csv
 from pathlib import Path
 
@@ -17,7 +9,7 @@ from src.scorer import CRITERIA, MODEL, score_essay
 ROOT = Path(__file__).resolve().parents[1]
 OUT_FILE = ROOT / "results" / "predictions.csv"
 CONDITIONS = ["full", "names", "shuffled"]
-RUNS = [0, 1, 2]  # the run number is also the seed
+RUNS = [0, 1, 2]
 COLUMNS = ["text_id", "condition", "run", "criterion", "score", "confidence", "quote"]
 
 
@@ -26,7 +18,6 @@ def main() -> None:
     subset_ids = (ROOT / "splits" / "test_subset_ids.txt").read_text().split()
     essays = df[df["text_id"].isin(subset_ids)]
 
-    # What is already done (text_id, condition, run)?
     done = set()
     if OUT_FILE.exists():
         old = pd.read_csv(OUT_FILE)
@@ -46,14 +37,14 @@ def main() -> None:
         for row, condition, run in tqdm(jobs):
             try:
                 scores = score_essay(row["full_text"], condition, seed=run)
-            except Exception as e:  # skip; it will be tried again on the next start
+            except Exception as e:
                 print(f"\nFailed {row['text_id']} {condition} run {run}: {e}")
                 continue
             for c in CRITERIA:
                 s = scores[c]
                 writer.writerow([row["text_id"], condition, run, c,
                                  s["score"], s["confidence"], s["quote"]])
-            f.flush()  # save to disk now, in case the run stops
+            f.flush()
 
 
 if __name__ == "__main__":

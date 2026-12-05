@@ -1,0 +1,31 @@
+criterion,system,QWK,QWK_low,QWK_high,MAE,MAE_low,MAE_high,QWK_run_sd
+cohesion,baseline,0.0,0.0,0.0,0.54,0.478,0.6,0.0
+cohesion,full,0.559,0.459,0.628,0.428,0.386,0.472,0.02
+cohesion,names,0.482,0.392,0.556,0.478,0.427,0.529,0.036
+cohesion,shuffled,0.521,0.426,0.591,0.458,0.412,0.503,0.022
+cohesion,human ceiling,0.562,,,,,,
+syntax,baseline,0.0,0.0,0.0,0.512,0.452,0.568,0.0
+syntax,full,0.451,0.341,0.537,0.418,0.372,0.464,0.019
+syntax,names,0.3,0.233,0.366,0.625,0.571,0.685,0.02
+syntax,shuffled,0.459,0.356,0.533,0.435,0.391,0.48,0.017
+syntax,human ceiling,0.559,,,,,,
+vocabulary,baseline,0.0,0.0,0.0,0.42,0.36,0.482,0.0
+vocabulary,full,0.432,0.328,0.525,0.405,0.36,0.453,0.006
+vocabulary,names,0.334,0.255,0.409,0.512,0.462,0.564,0.023
+vocabulary,shuffled,0.398,0.305,0.484,0.452,0.404,0.502,0.039
+vocabulary,human ceiling,0.518,,,,,,
+phraseology,baseline,0.0,0.0,0.0,0.495,0.435,0.558,0.0
+phraseology,full,0.36,0.282,0.43,0.563,0.507,0.618,0.036
+phraseology,names,0.24,0.184,0.295,0.758,0.696,0.821,0.013
+phraseology,shuffled,0.265,0.195,0.329,0.802,0.739,0.866,0.014
+phraseology,human ceiling,0.561,,,,,,
+grammar,baseline,0.0,0.0,0.0,0.595,0.538,0.658,0.0
+grammar,full,0.206,0.151,0.26,0.745,0.667,0.826,0.037
+grammar,names,0.145,0.105,0.188,0.862,0.775,0.952,0.01
+grammar,shuffled,0.231,0.161,0.291,0.771,0.692,0.854,0.019
+grammar,human ceiling,0.593,,,,,,
+conventions,baseline,0.0,0.0,0.0,0.492,0.435,0.548,0.0
+conventions,full,0.393,0.3,0.483,0.594,0.53,0.653,0.03
+conventions,names,0.168,0.118,0.225,0.957,0.882,1.027,0.01
+conventions,shuffled,0.287,0.209,0.363,0.814,0.742,0.882,0.01
+conventions,human ceiling,0.58,,,,,,

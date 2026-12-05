@@ -1,14 +1,3 @@
-"""Make the fixed 80/20 train/test split of data/train.csv.
-
-The Kaggle file data/test.csv has only 3 essays and no human scores,
-so it cannot be used as a held-out test set. We split train.csv instead.
-
-Only essay IDs are saved (not the essays), so the split files can be
-committed without redistributing the data.
-
-Run: python -m src.split_data
-"""
-
 from pathlib import Path
 
 import pandas as pd
